@@ -11,3 +11,4 @@
 * Logik für Suchalgorithmen usw. mit JS
 * Google Maps
 * Datenbank anbindung
+* als User anmelden
