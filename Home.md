@@ -6,7 +6,7 @@
 * Florian Marks
 
 <br> Ideen :
-AJAX für Profil. Ein Beitrag pro Seite aber mit "Next" - Button weitere Beiträge ansehen.
+* AJAX für Profil. Ein Beitrag pro Seite aber mit "Next" - Button weitere Beiträge ansehen.
 
 <br> To-Do-Liste:
 * HTML Grundgerüst, CSS
