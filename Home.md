@@ -1,17 +1,14 @@
-**Welcome to the MoWeSS17StelmachZajacMarks wiki!**
+# Projekttitel: **Pavel's**  
 
 ## Gruppenmitglieder:
 * Valerij Stelmach 
 * Simone Zajac
-* Florian Marks
+* Florian Marks  
+
+## Projektbeschreibung:  
+Unser Projekt besteht aus der Realisierung eines Reiseblogs. Reisende bekommen die Möglichkeit ihre Abenteuer und Erlebnisse mit anderen zu teilen. Es können also Blogeinträge hochgeladen werden, in denen Geschichten, Tipps und Empfehlungen festgehalten werden. Die Leser können zufällige Beiträge erhalten, sich die neuesten Beiträge oder alle Beiträge ihres Lieblingsbloggers angucken.     
+Der Name Projekttitel "Pavel's" setzt sich zusammen aus "Pencil" und "Travel". Die Bedeutung, die dahinter steht ist, dass man seine Reiseerlebnisse skizzieren und alle Leser daran teilhaben lassen soll.
 
 <br> Ideen :
 * AJAX für Profil. Ein Beitrag pro Seite aber mit "Next" - Button weitere Beiträge ansehen.
 
-<br> To-Do-Liste:
-* HTML Grundgerüst, CSS
-* Seiten verbinden, Online stellen
-* Logik für Suchalgorithmen usw. mit JS
-* Google Maps
-* Datenbank anbindung
-* als User anmelden
