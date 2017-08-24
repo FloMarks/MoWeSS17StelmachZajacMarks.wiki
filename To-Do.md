@@ -1,5 +1,11 @@
-* irgendwo muss es einen Button geben "neuen Eintrag erstellen"
-* Seiten müssen auf allen Devices richtig dargestellt werden 
-* Bilder werden bei Overview nicht angezeigt
-* Maps muss mi Datenbank verbunden werden
-* Suchalgorithmus für Suche
+* Maps muss mit Datenbank verbunden werden  
+* Verlinkung des Namens mit dem Profil  
+* Button für eigenes Profil  
+* Kacheln müssen mit DB verbunden werden  
+* SEO 
+* Dokumentation durchgehen und schreiben
+
+
+Sachen die wir zeitlich nicht geschafft
+* Suchalgorithmus für Suche  
+* Bilder zu Beitrag hochladen
