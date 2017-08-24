@@ -1,10 +1,10 @@
-* Maps muss mit Datenbank verbunden werden  (Simone(Zitrone))
-* Verlinkung des Namens mit dem Profil (Ich(CoolerTyp(BesserAlsSpacketundZitrone(Wirklich))))
-* Button für eigenes Profil (Ich(CoolerTyp(BesserAlsSpacketundZitrone(Wirklich))))
-* Kacheln müssen mit DB verbunden werden (Valerij(Spacket)) 
+* Maps muss mit Datenbank verbunden werden  (S)
+* Verlinkung des Namens mit dem Profil (F)
+* Button für eigenes Profil (F)
+* Kacheln müssen mit DB verbunden werden (V) 
 * SEO 
 * Dokumentation durchgehen und schreiben   
-* htaccess (Valerij(Spacket)) 
+* htaccess (V) 
 
 
 Sachen die wir zeitlich nicht geschafft
