@@ -3,7 +3,7 @@
 * Kacheln müssen mit DB verbunden werden (V) 
 * Dokumentation durchgehen und schreiben   
 * htaccess (V) 
-* **CODE AUFRÄUMEN UND KOMMENTIEREN**
+* **CODE AUFRÄUMEN UND KOMMENTIEREN** --> Code doppelt? in php
 * sind alle Seiten responsive?
 
 Sachen die wir zeitlich nicht geschafft
