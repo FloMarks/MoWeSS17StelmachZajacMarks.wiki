@@ -4,6 +4,7 @@
 * Dokumentation durchgehen und schreiben   
 * htaccess (V) 
 * **CODE AUFRÄUMEN UND KOMMENTIEREN**
+* sind alle Seiten responsive?
 
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
