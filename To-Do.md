@@ -5,6 +5,7 @@
 * htaccess (V) 
 * **CODE AUFRÄUMEN UND KOMMENTIEREN** --> Code doppelt? in php
 * sind alle Seiten responsive?
+* Bilder anpassen bei Blogeinträgen?
 
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
