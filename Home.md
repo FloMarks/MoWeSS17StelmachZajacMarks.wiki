@@ -1,9 +1,9 @@
 # Projekttitel: **Pavel's**  
 
-## Gruppenmitglieder:
-* Valerij Stelmach 
-* Simone Zajac
-* Florian Marks  
+## Gruppenmitglieder und Matrikelnummern:
+* Valerij Stelmach, 11111230 
+* Simone Zajac, 11112993
+* Florian Marks, 11110325  
 
 ## Projektbeschreibung:  
 Unser Projekt besteht aus der Realisierung eines Reiseblogs. Reisende bekommen die Möglichkeit ihre Abenteuer und Erlebnisse mit anderen zu teilen. Es können also Blogeinträge hochgeladen werden, in denen Geschichten, Tipps und Empfehlungen festgehalten werden. Die Leser können zufällige Beiträge erhalten, sich die neuesten Beiträge oder alle Beiträge ihres Lieblingsbloggers angucken.     
