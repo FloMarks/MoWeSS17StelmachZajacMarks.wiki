@@ -3,7 +3,7 @@
 * Kacheln müssen mit DB verbunden werden (V) 
 * Dokumentation durchgehen und schreiben   
 * htaccess (V) 
-
+* **CODE AUFRÄUMEN UND KOMMENTIEREN**
 
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
