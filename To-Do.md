@@ -7,7 +7,8 @@
 * sind alle Seiten responsive? nein (V)
 * Bilder anpassen bei Blogeinträgen?
 * Bleistiftreisen im Footer rausnehmen  
-* von Profil auf blog_entry gelangen durch klicken auf Eintrag?
+* von Profil auf blog_entry gelangen durch klicken auf Eintrag? 
+* CSS-minimieren
 
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
