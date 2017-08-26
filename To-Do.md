@@ -6,7 +6,8 @@
 * **CODE AUFRÄUMEN UND KOMMENTIEREN** --> Code doppelt? in php
 * sind alle Seiten responsive? nein (V)
 * Bilder anpassen bei Blogeinträgen?
-* Bleistiftreisen im Footer rausnehmen
+* Bleistiftreisen im Footer rausnehmen  
+
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
 * Bilder zu Beitrag hochladen
