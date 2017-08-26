@@ -4,7 +4,7 @@
 * Dokumentation durchgehen und schreiben   
 * htaccess (V) 
 * **CODE AUFRÄUMEN UND KOMMENTIEREN** --> Code doppelt? in php
-* sind alle Seiten responsive?
+* sind alle Seiten responsive? nein (V)
 * Bilder anpassen bei Blogeinträgen?
 
 Sachen die wir zeitlich nicht geschafft
