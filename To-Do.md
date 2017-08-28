@@ -5,11 +5,11 @@
 * htaccess (V) 
 * **CODE AUFRÄUMEN UND KOMMENTIEREN** --> Code doppelt? in php
 * sind alle Seiten responsive? nein (V)
-* Bilder anpassen bei Blogeinträgen?
-* Bleistiftreisen im Footer rausnehmen  
+* Bilder anpassen bei Blogeinträgen? in DB vermerken 
+* Bleistiftreisen im Footer rausnehmen (S)  
 * von Profil auf blog_entry gelangen durch klicken auf Eintrag? 
-* CSS-minimieren  
-* Iwo auf Seite unsere Namen vermerken?
+* CSS-minimieren (S)  
+* Iwo auf Seite unsere Namen vermerken? (S)
 * Zwei Ordner images
   
 Sachen die wir zeitlich nicht geschafft
