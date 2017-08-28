@@ -10,7 +10,8 @@
 * von Profil auf blog_entry gelangen durch klicken auf Eintrag? 
 * CSS-minimieren  
 * Iwo auf Seite unsere Namen vermerken?
-
+* Zwei Ordner images
+  
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
 * Bilder zu Beitrag hochladen
