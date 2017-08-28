@@ -8,7 +8,8 @@
 * Bilder anpassen bei Blogeinträgen?
 * Bleistiftreisen im Footer rausnehmen  
 * von Profil auf blog_entry gelangen durch klicken auf Eintrag? 
-* CSS-minimieren
+* CSS-minimieren  
+* Iwo auf Seite unsere Namen vermerken?
 
 Sachen die wir zeitlich nicht geschafft
 * Suchalgorithmus für Suche  
