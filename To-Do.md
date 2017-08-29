@@ -5,7 +5,3 @@
 * Bilder anpassen bei Blogeinträgen und Profil? in DB vermerken (F) 
 * CSS-minimieren (V)  
 * Beiträge auf Profil für User anpassen (F)
-  
-Sachen die wir zeitlich nicht geschafft
-* Suchalgorithmus für Suche  
-* Bilder zu Beitrag hochladen
