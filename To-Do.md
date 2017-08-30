@@ -6,3 +6,4 @@
 * CSS-minimieren (V)  
 * Beiträge auf Profil für User anpassen (F)
 * Ordner images ist noch zweimal vorhanden
+* In Dokumentation Punkt 9 und 10 überarbeiten
