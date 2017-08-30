@@ -1,6 +1,5 @@
 * Dokumentation durchgehen und schreiben (S)
 * htaccess (V), In Dokumentation Punkt 9 und 10 überarbeiten (S)
-* sind alle Seiten responsive? nicht ganz (V) 
 * footer user profil (F)
 * navi fixen responsive (F)
 * CSS-minimieren (V)  
