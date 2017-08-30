@@ -3,4 +3,4 @@
 * footer user profil (F)
 * CSS-minimieren (V)  
 * in User_Profil noch js funktion --> in ajax_profil.js auslagern (F)
-*alle user und beiträge anlegen und als sql datei exportieren (?)
+* alle user und beiträge anlegen und als sql datei exportieren (?)
