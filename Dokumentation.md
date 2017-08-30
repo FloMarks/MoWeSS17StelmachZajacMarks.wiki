@@ -1,4 +1,4 @@
-#### 1. CSS getrennt, KEIN Inline-CSS!!!!!!!  
+#### 1. CSS getrennt, KEIN Inline-CSS  
 Um eine bessere Übersicht zu gewährleisten, haben wir für jede Seite einen Ordner angelegt, in denen sich die entsprechende HTML/PHP und CSS Datei befindet. CSS wurde im Header der HTML-Datei mittels ```<link href="nameDerCSSDatei.css" rel="stylesheet">``` eingebunden. Inline-CSS wurde nicht verwendet, um Inhalt und Präsentation zu trennen. Außerdem haben wir dadurch Zeit bei späteren Änderungen gespart.
 
 #### 2. Responsive Design
@@ -24,7 +24,7 @@ Um unsere Datenbank laufen zu lassen und diese zu testen, haben wir mit XAMPP ge
 #### 5. AJAX-Request mit Antwort im JSON-Format
 Das User-Profil verfügt über eine Übersicht von allen Blogeinträgen, die ein User je verfasst hat. Über die Schaltfläche „Nächster Beitrag“ wird ein AJAX-Request an die Datenbank gesendet und der nächste Beitrag wird angezeigt. Den zugehörigen Code kann man in der Datei ```/profil/ajax_profil.js``` finden. 
 
-#### 6. Mindestens eine JS-Funktion (externe Datei, kein Inline-Skript-Tag)!!!
+#### 6. Mindestens eine JS-Funktion (externe Datei, kein Inline-Skript-Tag)
 Alle benötigten JavaScript-Funktionen wurden in eine separate Datei ausgelagert und am Fuße des Bodys an das entsprechende HTML-Dokument gebunden. Die JS-Dateien lassen sich in den Ordnern der einzelnen Seiten finden, vorausgesetzt bei der Umsetzung der Seite wurde die Skriptsprache JavaScript benötigt. Es folgt eine Aufzählung der Funktionen, die mit JavaScript umgesetzt wurden und die zugehörigen JS-Dateien:  
 
 Google Maps in ```/blog_entrys/map.js```
