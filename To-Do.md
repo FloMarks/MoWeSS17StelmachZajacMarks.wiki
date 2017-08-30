@@ -1,6 +1,5 @@
 * Dokumentation durchgehen und schreiben (S)
 * htaccess (V), In Dokumentation Punkt 9 und 10 überarbeiten (S)
 * footer user profil (F)
-* navi fixen responsive (F)
 * CSS-minimieren (V)  
 * in User_Profil noch js funktion --> in ajax_profil.js auslagern (F)
