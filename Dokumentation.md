@@ -31,8 +31,8 @@ Google Maps in ```/blog_entrys/map.js```
 Navigation in ```/navigation/navi_code.js```
 Ajax-Request in ```/profil/ajax_profil.js```
 
-#### 7. JS-Framework/Toolkit/Node.js mindestens einmal genutzt
-jQuery Funktion  genutzt für userprofil steht in ajax_profil.js
+#### 7. JS-Framework/Toolkit/Node.js mindestens einmal genutzt  
+In der Datei ```/profil/ajax_profil.js``` wurde in der Funktion jQuery verwendet.
 
 #### 8. Minimierte CSS-/JS-Datei
 Die CSS- und JS-Dateien wurden mit Hilfe einer Webseite in einen Einzeiler umgewandelt: **URL der Seite**. Die minimierten Dateien lassen sich in einem extra Ordner mit dem Namen "minimierte Dateien" finden. Wir haben uns dafür entschieden, die übersichtlichen CSS in den jeweiligen Ordnern zu lassen und nicht durch die minimierten zu ersetzen, damit ersichtlich ist, an welcher Stelle der Responsive Teil beginnt. 
