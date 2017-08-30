@@ -1,8 +1,7 @@
-* Dokumentation durchgehen und schreiben   
-* htaccess (V), In Dokumentation Punkt 9 und 10 überarbeiten
-* Code kommentieren und aufräumen (richtig einrücken)
+* Dokumentation durchgehen und schreiben (S)
+* htaccess (V), In Dokumentation Punkt 9 und 10 überarbeiten (S)
 * sind alle Seiten responsive? nicht ganz (V) Reg (F)
-* footer user profil
-* navi fixen responsive
+* footer user profil (F)
+* navi fixen responsive (F)
 * CSS-minimieren (V)  
-* in User_Profil noch js funktion --> in ajax_profil.js auslagern
+* in User_Profil noch js funktion --> in ajax_profil.js auslagern (F)
