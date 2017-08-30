@@ -1,6 +1,6 @@
 * Dokumentation durchgehen und schreiben   
 * htaccess (V) 
-* Code kommentieren und aufräumen
+* Code kommentieren und aufräumen (richtig einrücken)
 * sind alle Seiten responsive? nicht ganz (V) Login / Reg (F)
 * Bilder anpassen bei Blogeinträgen und Profil? in DB vermerken (F) 
 * CSS-minimieren (V)  
