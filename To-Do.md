@@ -4,4 +4,4 @@
 * sind alle Seiten responsive? nicht ganz (V) Login / Reg (F)
 * CSS-minimieren (V)  
 * In Dokumentation Punkt 9 und 10 überarbeiten
-* in User_Profil noch js funktion
+* in User_Profil noch js funktion --> in ajax_profil.js auslagern
