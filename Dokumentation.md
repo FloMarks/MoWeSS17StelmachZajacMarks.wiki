@@ -4,14 +4,14 @@ Um eine bessere Übersicht zu gewährleisten, haben wir für jede Seite einen Or
 #### 2. Responsive Design
 Der Responsive Part der Designs befindet sich im unteren Teil der CSS-Dateien. Es folgt eine Auflistung der Zeilen, in denen der Reponsive Part beginnt:  
 
-/blog_entrys/blog_entry_style.css Zeile  
-/blog_entry/create_entry_style.css Zeile  
-/login_system/login_style.ccs Zeile 116  
-/login_system/register_style.css Zeile 80  
-/navigation/navi_style.cc Zeile 109  
-/overview/overview_style.css Zeile 248  
-/profil/user_profil.css Zeile 141  
-/startseite/startseite_style.css Zeile 143
+```/blog_entrys/blog_entry_style.css``` Zeile  
+```/blog_entry/create_entry_style.css``` Zeile  
+```/login_system/login_style.ccs``` Zeile 116  
+```/login_system/register_style.css``` Zeile 80  
+```/navigation/navi_style.css``` Zeile 109  
+```/overview/overview_style.css``` Zeile 248  
+```/profil/user_profil.css``` Zeile 141  
+```/startseite/startseite_style.css``` Zeile 143
   
 #### 3. Session (z.B. Login für Admin/User)
 Der User hat die Möglichkeit sich zu registrieren, um mehrere Funktionen nutzen zu können, wie bspw. einen Blogeintrag zu erstellen. Ist der Nutzer einmal registriert, kann er sich anschließend mit seinem Username und Passwort einloggen. Der Code, der die Anmeldung bzw. Abmeldung realisiert steht in der Datei ```/login_system/register-inc.php``` (für die einmalige Registrierung), ```/login_system/login-inc.php``` (für den normalen Login) und in ```/login_system/logout-inc.php``` (für die Abmeldung).
