@@ -52,3 +52,5 @@ Bei der Beispiel-Webseite haben wir folgende Möglichkeiten zur Suchmaschinenopt
 * Seo.php ist (möglicherweise) ein Deadlink, weil diese Datei nicht existiert (Zeile 22 in index.php)  
 * Das Logo hat keinen alt-tag (Zeile 14 in index.php)
 * Die ID "mydiv" wird zweimal verwendet (Zeile 17 und Zeile 24 in index.php), alternativ müsste eine class verwendet werden 
+
+Quellenangabe: alle Bilder sind lizenzfrei und wurden von Pexels.de bezogen.
