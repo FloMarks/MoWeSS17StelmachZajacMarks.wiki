@@ -4,3 +4,4 @@
 * alle user und beiträge anlegen und als sql datei exportieren (?)
 * JS Datei(en) minimieren
 * Font fixen
+* Bilder Quellenangabe
