@@ -39,10 +39,10 @@ In der Datei ```/profil/ajax_profil.js``` wurde in der Funktion jQuery verwendet
 Die CSS- und JS-Dateien wurden mit Hilfe einer Webseite in einen Einzeiler umgewandelt: ```http://dean.edwards.name/packer/``` (für JS) und ```https://csscompressor.com/``` (für CSS). Die minimierten Dateien lassen sich in den jeweiligen Ordnern der einzelnen Webseiten finden. 
 
 #### 9. Komprimierung mit Deflate oder GZIP via htaccess oder vorkomprimiert  
-Die Komprimierung mit Deflate befindet sich in der Datei ```.htaccess```.
+Die Komprimierung mit Deflate befindet sich in der Datei ```.htaccess-Datei```.
 
 #### 10. Caching mit htaccess oder PHP (z.B. phpfastcache)  
-Auch der Code zum Caching mit htaccess befindet sich in der Datei ```.htaccess```
+Auch der Code zum Caching mit htaccess befindet sich in der Datei ```.htaccess-Datei```
 
 #### 11. Drei Suchmaschinenoptimierungen
 Bei der Beispiel-Webseite haben wir folgende Möglichkeiten zur Suchmaschinenoptimierung gefunden: 
